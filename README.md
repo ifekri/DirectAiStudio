@@ -27,10 +27,10 @@
 
 ### Highlights
 
-- **Orchestrated Pipelines (`sw-workflow`)**: Dedicated stage tables for **Feature Films / Stage Plays** (Stages 0–7), **TV & Streaming Series** (Stages S0–S7), and **Classical Chinese Opera** (*Banqiang* X0–X6 and *Qupai* Q0–Q6).
+- **Orchestrated Pipelines (`sw-workflow`)**: Dedicated stage tables for **Feature Films / Stage Plays** (Stages 0–7), **TV & Streaming Series** (Stages S0–S7), and **Classical Chinese Opera** (_Banqiang_ X0–X6 and _Qupai_ Q0–Q6).
 - **Persistent Story Bible**: Records locked decisions, stage deliverables, and revision logs in `story-bible.md` so multi-session script development never loses narrative continuity.
 - **Diagnostic Checklists**: Structured audits across Structure, Character, Dialogue, Scene Craft, Format, Genre Anatomy, and Organic Story Anatomy to catch weak Act IIs, flat antagonists, or missing value shifts.
-- **Global Craft Coverage**: Synthesizes Hollywood classic/modern methods alongside Japanese, Korean, French, Mainland Chinese, and classical Chinese opera dramaturgy—plus deep auteur breakdowns of **Anton Chekhov**, **Yasujiro Ozu**, and **Jesse Armstrong (*Succession*)**.
+- **Global Craft Coverage**: Synthesizes Hollywood classic/modern methods alongside Japanese, Korean, French, Mainland Chinese, and classical Chinese opera dramaturgy—plus deep auteur breakdowns of **Anton Chekhov**, **Yasujiro Ozu**, and **Jesse Armstrong (_Succession_)**.
 - **Multilingual Output with Terminology Anchoring**: Respond in any language while anchoring technical craft terms back to their original source vocabulary via [`terms.md`](plugins/DirectAiStudio/skills/sw-workflow/terms.md).
 
 ---
@@ -97,60 +97,60 @@ flowchart LR
 
 ### 1. Project Orchestration (1)
 
-| Skill | Focus |
-| :--- | :--- |
+| Skill                                                               | Focus                                                                                                                                                                                                              |
+| :------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [`sw-workflow`](plugins/DirectAiStudio/skills/sw-workflow/SKILL.md) | Master project orchestrator: feature, series, and opera stage maps, `story-bible.md` state persistence, advisory exit checks, and cross-language [`terms.md`](plugins/DirectAiStudio/skills/sw-workflow/terms.md). |
 
 ### 2. Feature Film & Dramatic Craft (10)
 
-| Skill | Focus |
-| :--- | :--- |
-| [`sw-premise-theme`](plugins/DirectAiStudio/skills/sw-premise-theme/SKILL.md) | Subject selection, Egri's premise, McKee's controlling idea, Cron's misbelief, dramatic core (*xihe*), and logline vetting. |
-| [`sw-story-structure`](plugins/DirectAiStudio/skills/sw-story-structure/SKILL.md) | Field's paradigm, Snyder's 15-beat sheet & 40-card board, McKee's hierarchy, Hoxter's 9 beats, Hicks's 3-act psychology, and Lu Jun's *qichengzhuanhe*. |
-| [`sw-truby-anatomy`](plugins/DirectAiStudio/skills/sw-truby-anatomy/SKILL.md) | John Truby's organic story anatomy: designing principle, 7 key steps, 22-step structure, four-corner opposition, and story world. |
-| [`sw-genre-anatomy`](plugins/DirectAiStudio/skills/sw-genre-anatomy/SKILL.md) | John Truby's *The Anatomy of Genres*: genre life-philosophies, beat systems, 3–4 genre hybrids, and transcending genre conventions. |
-| [`sw-character-conflict`](plugins/DirectAiStudio/skills/sw-character-conflict/SKILL.md) | 3D characters, unity of opposites, orchestration, pivotal character, antagonist engineering, and rising vs. static/jumping conflict. |
-| [`sw-character-bio`](plugins/DirectAiStudio/skills/sw-character-bio/SKILL.md) | Character bios, breakdowns, and cast lists by medium and recipient (US/UK spec, series bible, Japanese/Korean/Chinese/opera submissions). |
-| [`sw-scene-craft`](plugins/DirectAiStudio/skills/sw-scene-craft/SKILL.md) | Scene value shifts, action/reaction beats, text vs. subtext, sequence design, pacing, transitions, and visual motif systems. |
-| [`sw-dialogue`](plugins/DirectAiStudio/skills/sw-dialogue/SKILL.md) | Dialogue as action, said/unsaid/unsayable, exposition as ammunition, character voice distinctiveness, and revision diagnostics. |
-| [`sw-format-adaptation`](plugins/DirectAiStudio/skills/sw-format-adaptation/SKILL.md) | Screenplay page craft (Fountain/Hollywood, Chinese scene-number, Japanese formats), draft chains, revision discipline, and adaptation rules. |
-| [`sw-industry-business`](plugins/DirectAiStudio/skills/sw-industry-business/SKILL.md) | Commercial idea vetting (PROBLEM test), query letters, pitching, agents, options, WGA credits, gross vs. net, and career strategy. |
+| Skill                                                                                   | Focus                                                                                                                                                   |
+| :-------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`sw-premise-theme`](plugins/DirectAiStudio/skills/sw-premise-theme/SKILL.md)           | Subject selection, Egri's premise, McKee's controlling idea, Cron's misbelief, dramatic core (_xihe_), and logline vetting.                             |
+| [`sw-story-structure`](plugins/DirectAiStudio/skills/sw-story-structure/SKILL.md)       | Field's paradigm, Snyder's 15-beat sheet & 40-card board, McKee's hierarchy, Hoxter's 9 beats, Hicks's 3-act psychology, and Lu Jun's _qichengzhuanhe_. |
+| [`sw-truby-anatomy`](plugins/DirectAiStudio/skills/sw-truby-anatomy/SKILL.md)           | John Truby's organic story anatomy: designing principle, 7 key steps, 22-step structure, four-corner opposition, and story world.                       |
+| [`sw-genre-anatomy`](plugins/DirectAiStudio/skills/sw-genre-anatomy/SKILL.md)           | John Truby's _The Anatomy of Genres_: genre life-philosophies, beat systems, 3–4 genre hybrids, and transcending genre conventions.                     |
+| [`sw-character-conflict`](plugins/DirectAiStudio/skills/sw-character-conflict/SKILL.md) | 3D characters, unity of opposites, orchestration, pivotal character, antagonist engineering, and rising vs. static/jumping conflict.                    |
+| [`sw-character-bio`](plugins/DirectAiStudio/skills/sw-character-bio/SKILL.md)           | Character bios, breakdowns, and cast lists by medium and recipient (US/UK spec, series bible, Japanese/Korean/Chinese/opera submissions).               |
+| [`sw-scene-craft`](plugins/DirectAiStudio/skills/sw-scene-craft/SKILL.md)               | Scene value shifts, action/reaction beats, text vs. subtext, sequence design, pacing, transitions, and visual motif systems.                            |
+| [`sw-dialogue`](plugins/DirectAiStudio/skills/sw-dialogue/SKILL.md)                     | Dialogue as action, said/unsaid/unsayable, exposition as ammunition, character voice distinctiveness, and revision diagnostics.                         |
+| [`sw-format-adaptation`](plugins/DirectAiStudio/skills/sw-format-adaptation/SKILL.md)   | Screenplay page craft (Fountain/Hollywood, Chinese scene-number, Japanese formats), draft chains, revision discipline, and adaptation rules.            |
+| [`sw-industry-business`](plugins/DirectAiStudio/skills/sw-industry-business/SKILL.md)   | Commercial idea vetting (PROBLEM test), query letters, pitching, agents, options, WGA credits, gross vs. net, and career strategy.                      |
 
 ### 3. Television & Streaming Series (6)
 
-| Skill | Focus |
-| :--- | :--- |
-| [`sw-series-engine-bible`](plugins/DirectAiStudio/skills/sw-series-engine-bible/SKILL.md) | Repeatable series engine/franchise, conflict character webs, pilot types, springboards, pitch decks, and series bibles. |
-| [`sw-series-structure`](plugins/DirectAiStudio/skills/sw-series-structure/SKILL.md) | Cold opens/teasers, broadcast 4/5/6-act grids, streaming invisible-act tests, act outs, A/B/C story weaving, and season arcs. |
-| [`sw-writers-room`](plugins/DirectAiStudio/skills/sw-writers-room/SKILL.md) | Cracking stories collectively, beat sheets, outlines, 14-day/6-week schedules, notes discipline, staffing ladders, and production rewrites. |
-| [`sw-sitcom-comedy`](plugins/DirectAiStudio/skills/sw-sitcom-comedy/SKILL.md) | Half-hour comedy & sitcom craft: premise-driven comedy, setup/punchline mechanics, toppers, running gags, and multi-cam vs. single-cam rooms. |
-| [`sw-series-case-studies`](plugins/DirectAiStudio/skills/sw-series-case-studies/SKILL.md) | Primary-text breakdowns of *The West Wing*, *The Sopranos*, *Downton Abbey*, *Fleabag*, Calvisi's pilot beat sheets, Yuji Sakamoto, and Noh Hee-kyung. |
-| [`succession-series-writing`](plugins/DirectAiStudio/skills/succession-series-writing/SKILL.md) | Complete 4-season (39-episode) craft study of Jesse Armstrong's *Succession* shooting scripts: invisible acts, container episodes, and finale design. |
+| Skill                                                                                           | Focus                                                                                                                                                  |
+| :---------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`sw-series-engine-bible`](plugins/DirectAiStudio/skills/sw-series-engine-bible/SKILL.md)       | Repeatable series engine/franchise, conflict character webs, pilot types, springboards, pitch decks, and series bibles.                                |
+| [`sw-series-structure`](plugins/DirectAiStudio/skills/sw-series-structure/SKILL.md)             | Cold opens/teasers, broadcast 4/5/6-act grids, streaming invisible-act tests, act outs, A/B/C story weaving, and season arcs.                          |
+| [`sw-writers-room`](plugins/DirectAiStudio/skills/sw-writers-room/SKILL.md)                     | Cracking stories collectively, beat sheets, outlines, 14-day/6-week schedules, notes discipline, staffing ladders, and production rewrites.            |
+| [`sw-sitcom-comedy`](plugins/DirectAiStudio/skills/sw-sitcom-comedy/SKILL.md)                   | Half-hour comedy & sitcom craft: premise-driven comedy, setup/punchline mechanics, toppers, running gags, and multi-cam vs. single-cam rooms.          |
+| [`sw-series-case-studies`](plugins/DirectAiStudio/skills/sw-series-case-studies/SKILL.md)       | Primary-text breakdowns of _The West Wing_, _The Sopranos_, _Downton Abbey_, _Fleabag_, Calvisi's pilot beat sheets, Yuji Sakamoto, and Noh Hee-kyung. |
+| [`succession-series-writing`](plugins/DirectAiStudio/skills/succession-series-writing/SKILL.md) | Complete 4-season (39-episode) craft study of Jesse Armstrong's _Succession_ shooting scripts: invisible acts, container episodes, and finale design.  |
 
 ### 4. International Screenwriting Traditions (3)
 
-| Skill | Focus |
-| :--- | :--- |
-| [`sw-chinese-series-practice`](plugins/DirectAiStudio/skills/sw-chinese-series-practice/SKILL.md) | Mainland Chinese TV drama craft, 3-min/15-min/episode-end suspense rules, planning/producer/contract document chains, and filing/review milestones. |
-| [`sw-japanese-screenwriting`](plugins/DirectAiStudio/skills/sw-japanese-screenwriting/SKILL.md) | Non-Hollywood Japanese screenwriting from 10 directors & writers (*kishotenketsu*, fragment-first, delayed theme, *kikakusho*, *tsukkomi* comedy). |
-| [`sw-korean-french-screenwriting`](plugins/DirectAiStudio/skills/sw-korean-french-screenwriting/SKILL.md) | Korean commercial drama (Oh Seung-uk, Choi Seok-hwan: field research, genre promise, trio model) & French auteur practice (Frédéric Auburtin). |
+| Skill                                                                                                     | Focus                                                                                                                                               |
+| :-------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`sw-chinese-series-practice`](plugins/DirectAiStudio/skills/sw-chinese-series-practice/SKILL.md)         | Mainland Chinese TV drama craft, 3-min/15-min/episode-end suspense rules, planning/producer/contract document chains, and filing/review milestones. |
+| [`sw-japanese-screenwriting`](plugins/DirectAiStudio/skills/sw-japanese-screenwriting/SKILL.md)           | Non-Hollywood Japanese screenwriting from 10 directors & writers (_kishotenketsu_, fragment-first, delayed theme, _kikakusho_, _tsukkomi_ comedy).  |
+| [`sw-korean-french-screenwriting`](plugins/DirectAiStudio/skills/sw-korean-french-screenwriting/SKILL.md) | Korean commercial drama (Oh Seung-uk, Choi Seok-hwan: field research, genre promise, trio model) & French auteur practice (Frédéric Auburtin).      |
 
 ### 5. Master Auteurs & Feature Case Studies (3)
 
-| Skill | Focus |
-| :--- | :--- |
-| [`chekhov-dramaturgy`](plugins/DirectAiStudio/skills/chekhov-dramaturgy/SKILL.md) | Anton Chekhov's complete plays: four-act mood structure, offstage events, no-villain environmental conflict, half-step-off dialogue, and three-layer endings. |
-| [`ozu-screenplay-style`](plugins/DirectAiStudio/skills/ozu-screenplay-style/SKILL.md) | Yasujiro Ozu & Kogo Noda's six screenplays: off-screen major events, pillow-shot breaks, minimal-syllable confessions, and diminishing endings. |
-| [`sw-american-case-studies`](plugins/DirectAiStudio/skills/sw-american-case-studies/SKILL.md) | Worked Hollywood film analyses: Westerns, screwball comedy, Billy Wilder, Hitchcock, *Mildred Pierce*, *Fargo*, *Eternal Sunshine*, *Chinatown*, and more. |
+| Skill                                                                                         | Focus                                                                                                                                                         |
+| :-------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`chekhov-dramaturgy`](plugins/DirectAiStudio/skills/chekhov-dramaturgy/SKILL.md)             | Anton Chekhov's complete plays: four-act mood structure, offstage events, no-villain environmental conflict, half-step-off dialogue, and three-layer endings. |
+| [`ozu-screenplay-style`](plugins/DirectAiStudio/skills/ozu-screenplay-style/SKILL.md)         | Yasujiro Ozu & Kogo Noda's six screenplays: off-screen major events, pillow-shot breaks, minimal-syllable confessions, and diminishing endings.               |
+| [`sw-american-case-studies`](plugins/DirectAiStudio/skills/sw-american-case-studies/SKILL.md) | Worked Hollywood film analyses: Westerns, screwball comedy, Billy Wilder, Hitchcock, _Mildred Pierce_, _Fargo_, _Eternal Sunshine_, _Chinatown_, and more.    |
 
-### 6. Classical Chinese Opera (*Xiqu*) Dramaturgy (4)
+### 6. Classical Chinese Opera (_Xiqu_) Dramaturgy (4)
 
-| Skill | Focus |
-| :--- | :--- |
-| [`sw-chinese-opera-banqiang`](plugins/DirectAiStudio/skills/sw-chinese-opera-banqiang/SKILL.md) | *Banqiang* (beat-tune) playwriting (Peking, Yu, Yue, Qinqiang, Ping, Hu, Sichuan *tanxi*): performance modes, *banshi*, *hangdang* role types, and *shisanzhe* rhymes. |
-| [`sw-chinese-opera-banqiang-cases`](plugins/DirectAiStudio/skills/sw-chinese-opera-banqiang-cases/SKILL.md) | Full-script *banqiang* case studies & creation records (*Suolin Nang*, *Shajiabang*, *Chaoyanggou*, *White Snake*, Yue opera, and regional operas). |
-| [`sw-chinese-opera-qupai`](plugins/DirectAiStudio/skills/sw-chinese-opera-qupai/SKILL.md) | *Qupai* (labeled-tune) playwriting (Yuan *zaju*, Ming-Qing *chuanqi*, Kunqu, Sichuan *gaoqiang*): musical modes, suites, *tianci* lyric-setting, and prosody. |
-| [`sw-chinese-opera-qupai-cases`](plugins/DirectAiStudio/skills/sw-chinese-opera-qupai-cases/SKILL.md) | Act-by-act *qupai* script corpus: Guan Hanqing's *zaju*, *The Peony Pavilion*, *The Peach Blossom Fan*, *The Palace of Eternal Life*, and *Bashan Xiucai*. |
+| Skill                                                                                                       | Focus                                                                                                                                                                  |
+| :---------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`sw-chinese-opera-banqiang`](plugins/DirectAiStudio/skills/sw-chinese-opera-banqiang/SKILL.md)             | _Banqiang_ (beat-tune) playwriting (Peking, Yu, Yue, Qinqiang, Ping, Hu, Sichuan _tanxi_): performance modes, _banshi_, _hangdang_ role types, and _shisanzhe_ rhymes. |
+| [`sw-chinese-opera-banqiang-cases`](plugins/DirectAiStudio/skills/sw-chinese-opera-banqiang-cases/SKILL.md) | Full-script _banqiang_ case studies & creation records (_Suolin Nang_, _Shajiabang_, _Chaoyanggou_, _White Snake_, Yue opera, and regional operas).                    |
+| [`sw-chinese-opera-qupai`](plugins/DirectAiStudio/skills/sw-chinese-opera-qupai/SKILL.md)                   | _Qupai_ (labeled-tune) playwriting (Yuan _zaju_, Ming-Qing _chuanqi_, Kunqu, Sichuan _gaoqiang_): musical modes, suites, _tianci_ lyric-setting, and prosody.          |
+| [`sw-chinese-opera-qupai-cases`](plugins/DirectAiStudio/skills/sw-chinese-opera-qupai-cases/SKILL.md)       | Act-by-act _qupai_ script corpus: Guan Hanqing's _zaju_, _The Peony Pavilion_, _The Peach Blossom Fan_, _The Palace of Eternal Life_, and _Bashan Xiucai_.             |
 
 ---
 
@@ -174,7 +174,7 @@ Once installed, prompt your agent naturally—skills activate automatically base
 All skill source files are written in English for universal readability, while every skill follows three cross-language rules defined in [`sw-workflow/SKILL.md`](plugins/DirectAiStudio/skills/sw-workflow/SKILL.md) and [`sw-workflow/terms.md`](plugins/DirectAiStudio/skills/sw-workflow/terms.md):
 
 1. **Output language matches your prompt**: Ask in English, Persian, Chinese, Japanese, Korean, French, or any other language and the agent responds in that language.
-2. **Terminology anchoring**: Established craft terms (such as *logline*, *act out*, *beat sheet*, *showrunner*, *controlling idea*) are anchored to their original terms rather than coined ad hoc.
+2. **Terminology anchoring**: Established craft terms (such as _logline_, _act out_, _beat sheet_, _showrunner_, _controlling idea_) are anchored to their original terms rather than coined ad hoc.
 3. **Script body independence**: You can discuss notes in one language while keeping the screenplay body itself in another language and its native format.
 
 ---
