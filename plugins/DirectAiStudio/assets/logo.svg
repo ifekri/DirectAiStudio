@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="DirectAiStudio Logo">
+  <defs>
+    <linearGradient id="das-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="das-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square badge with ~10% outer margin for both light and dark themes -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#das-bg)" stroke="#334155" stroke-width="4"/>
+
+  <!-- Minimalist clapperboard top bar -->
+  <path d="M58 84 L198 84 L198 66 C198 60 193 56 187 56 L69 56 C63 56 58 60 58 66 Z" fill="url(#das-accent)"/>
+  <path d="M84 56 L72 84 M114 56 L102 84 M144 56 L132 84 M174 56 L162 84" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Clapperboard slate body / screenplay frame -->
+  <rect x="58" y="88" width="140" height="106" rx="14" fill="#1E293B" stroke="#F8FAFC" stroke-width="5"/>
+
+  <!-- Stylized screenplay lines + dramatic beat spark -->
+  <line x1="80" y1="118" x2="146" y2="118" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="80" y1="141" x2="176" y2="141" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="80" y1="164" x2="132" y2="164" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Golden spark / director's focus star -->
+  <path d="M168 106 L171.5 114.5 L180 118 L171.5 121.5 L168 130 L164.5 121.5 L156 118 L164.5 114.5 Z" fill="#F59E0B"/>
+</svg>

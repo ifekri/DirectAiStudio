@@ -1,0 +1,23 @@
+{
+  "name": "direct-ai-studio",
+  "version": "1.0.0",
+  "description": "27 agent skills for screenwriting, television writing, and dramaturgy distilled from 47 craft books and 23 volumes of published scripts, scores, and plays.",
+  "author": {
+    "name": "M. Reza Fekri",
+    "url": "https://github.com/ifekri"
+  },
+  "homepage": "https://github.com/ifekri/DirectAiStudio",
+  "repository": "https://github.com/ifekri/DirectAiStudio",
+  "license": "MIT",
+  "keywords": [
+    "screenwriting",
+    "television-writing",
+    "dramaturgy",
+    "story-structure",
+    "dialogue",
+    "writers-room",
+    "playwriting",
+    "story-bible",
+    "agent-skills"
+  ]
+}

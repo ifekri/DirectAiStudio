@@ -1,0 +1,21 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local working drafts generated when testing skills
+story-bible.md
+characters-notes.md
+*.fountain

@@ -1,0 +1,18 @@
+{
+  "name": "direct-ai-studio",
+  "displayName": "DirectAiStudio",
+  "description": "27 agent skills for screenwriting, television writing, and dramaturgy distilled from 47 craft books and 23 volumes of published scripts, scores, and plays.",
+  "version": "1.0.0",
+  "author": {
+    "name": "M. Reza Fekri",
+    "url": "https://github.com/ifekri"
+  },
+  "homepage": "https://github.com/ifekri/DirectAiStudio",
+  "repository": "https://github.com/ifekri/DirectAiStudio",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Start a new feature screenplay project with a story bible from my premise",
+    "Design a TV series engine, pilot beat sheet, and season arc for a drama series",
+    "Run a full diagnostic review on my draft across structure, character, scene craft, and dialogue"
+  ]
+}
